@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>Meine erste Website</title>
+        <style>
+  body {
+  counter-reset: h1counter;
+}
+
+h1 {
+  counter-increment: h1counter;
+  counter-reset: h2counter;
+}
+
+h1::before {
+  content: counter(h1counter) " ";
+}
+
+h2 {
+  counter-increment: h2counter;
+}
+
+h2::before {
+  content: counter(h1counter) "." counter(h2counter) " ";
+}
+</style>
+    </head>
+    <body>
+        <h1>Überschrift mit Nummerierung</h1>
+        <p>Das ist ein Satz mit <strong>Fett</strong> und <em>Kursiv</em>. Dieser Paragraph ist nur noch ein bisschen länger
+        gemacht, damit er über mehrere Zeilen geht und es damit gut dargestellt werden muss.
+        Noch eine Zeile, damit der Paragraph noch länger ist.</p>
+        <p>Jetzt folgt aber ein neuer Paragraph (nach einem Zeilenumbruch). Auch dieser Paragraph
+        ist lang und die Darstellung sollte irgendwie klar machen, dass hier ein neuer Paragraph 
+        angefangen hat. Wie sehen diese beiden Paragraphen aus?</p>
+        <h2>Untergeordnete Überschrift</h2>
+        <p>Und dann folgt eine Liste:</p>
+        <ol>
+            <li>Bananen</li>
+            <li>Äpfel</li>
+            <li>Orangen</li>
+        </ol>
+        <h2>Nächste Überschrift</h2>
+        <p>Ist es möglich die Überschriften automatische nummerieren zu lassen? Oder müssen Sie
+        es mit der Hand machen?</p>
+    </body>
+    </html>
+    
